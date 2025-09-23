@@ -1,7 +1,7 @@
-package com.main.service;
+package com.main.google.controller.service;
 
 import com.fasterxml.jackson.dataformat.xml.XmlMapper;
-import com.main.model.RssFeedDetails;
+import com.main.google.controller.model.RssFeedDetails;
 import org.springframework.stereotype.Service;
 
 import java.net.URL;

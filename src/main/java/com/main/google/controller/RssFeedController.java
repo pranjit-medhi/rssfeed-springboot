@@ -1,14 +1,12 @@
-package com.main.controller;
+package com.main.google.controller;
 
-import com.main.model.RssFeedDetails;
-import com.main.service.RssFeedService;
+import com.main.google.controller.model.RssFeedDetails;
+import com.main.google.controller.service.RssFeedService;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
-
-import java.util.List;
 
 @RestController
 @RequestMapping("/api/rss")

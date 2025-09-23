@@ -1,4 +1,4 @@
-package com.main.model.rss;
+package com.main.google.controller.model.rss;
 
 public class Image {
     private String title;

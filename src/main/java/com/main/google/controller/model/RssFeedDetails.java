@@ -1,9 +1,8 @@
-package com.main.model;
+package com.main.google.controller.model;
 
-import com.fasterxml.jackson.dataformat.xml.annotation.JacksonXmlElementWrapper;
 import com.fasterxml.jackson.dataformat.xml.annotation.JacksonXmlProperty;
 import com.fasterxml.jackson.dataformat.xml.annotation.JacksonXmlRootElement;
-import com.main.model.rss.Channel;
+import com.main.google.controller.model.rss.Channel;
 
 
 @JacksonXmlRootElement(localName = "rss")

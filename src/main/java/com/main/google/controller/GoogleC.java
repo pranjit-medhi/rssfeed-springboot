@@ -1,7 +1,7 @@
-package com.main.controller;
+package com.main.google.controller;
 
-import com.main.model.TrendingItem;
-import com.main.service.GoogleFetch;
+import com.main.google.controller.model.TrendingItem;
+import com.main.google.controller.service.GoogleFetch;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;

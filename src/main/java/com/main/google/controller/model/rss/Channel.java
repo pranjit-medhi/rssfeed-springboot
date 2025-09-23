@@ -1,10 +1,8 @@
-package com.main.model.rss;
+package com.main.google.controller.model.rss;
 
 import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
 import com.fasterxml.jackson.dataformat.xml.annotation.JacksonXmlElementWrapper;
 import com.fasterxml.jackson.dataformat.xml.annotation.JacksonXmlProperty;
-import com.main.model.rss.Image;
-import com.main.model.rss.Item;
 
 import java.util.List;
 

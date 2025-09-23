@@ -1,4 +1,4 @@
-package com.main.model;
+package com.main.google.controller.model;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
